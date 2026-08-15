@@ -10,19 +10,19 @@ export interface RecaptchaProps
     siteKey?: string;
 
     /**
-     * Specify the placeholder text
+     * Badge position of the invisible recaptcha
      * @default "{'bottomright'} | {'bottomleft'} | {'inline'}"
      */
     badge?: string;
 
     /**
-     * Set to `true` to enable invisible recaptcha
+     * Size of the recaptcha widget
      * @default "{'invisible'} | {'normal'} | {'compact'}"
      */
     size?: string;
 }
 
-export default class TextInput extends SvelteComponentTyped<
+export default class Recaptcha extends SvelteComponentTyped<
     RecaptchaProps,
     {
         success: CustomEvent<any>;
@@ -30,6 +30,5 @@ export default class TextInput extends SvelteComponentTyped<
         expired: CustomEvent<any>;
         close: CustomEvent<any>;
         ready: CustomEvent<any>;
-    },
-    { labelText: {} }
+    }
 > {}
